@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>FakeStake Pro — Casino Demo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><div class="logo">Fake<span>Stake</span></div></div>
+  <div class="account">
+    <div id="balanceDisplay">Saldo: 100 ₿</div>
+    <a class="btn" href="pago.html">Depositar</a>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero card">
+    <h1>FakeStake Pro — Demo educativo</h1>
+    <p class="lead">Saldo inicial: <strong id="leadBalance">100 ₿</strong>. Juega con responsabilidad — esto es una simulación.</p>
+  </section>
+
+  <section class="games card">
+    <h2>Juegos</h2>
+    <div class="game-grid">
+      <div class="game" id="g-slots">
+        <h3>Tragamonedas</h3>
+        <div class="display" id="slotsDisplay">🍒 • 🍋 • 🔔</div>
+        <div class="controls"><button onclick="playSlots()">Jugar (5 ₿)</button></div>
+      </div>
+
+      <div class="game" id="g-roulette">
+        <h3>Ruleta</h3>
+        <div class="display" id="rouletteDisplay">—</div>
+        <div class="controls"><button onclick="playRoulette()">Jugar (5 ₿)</button></div>
+      </div>
+
+      <div class="game" id="g-cards">
+        <h3>Cartas (Sacar)</h3>
+        <div class="display" id="cardsDisplay">🂠</div>
+        <div class="controls"><button onclick="playCardDraw()">Jugar (5 ₿)</button></div>
+      </div>
+
+      <div class="game" id="g-dice">
+        <h3>Dados</h3>
+        <div class="display" id="diceDisplay">—</div>
+        <div class="controls"><button onclick="playDice()">Lanzar (5 ₿)</button></div>
+      </div>
+
+      <div class="game" id="g-coin">
+        <h3>Moneda</h3>
+        <div class="display" id="coinDisplay">🪙</div>
+        <div class="controls"><button onclick="playCoin()">Lanzar (5 ₿)</button></div>
+      </div>
+
+      <div class="game" id="g-crash">
+        <h3>Crash</h3>
+        <div class="display" id="crashDisplay">x1.00</div>
+        <div class="controls"><button onclick="playCrash()">Iniciar (5 ₿)</button></div>
+      </div>
+
+      <div class="game" id="g-bj">
+        <h3>Mini Blackjack</h3>
+        <div class="display" id="bjDisplay">—</div>
+        <div class="controls"><button onclick="playBlackjack()">Repartir (5 ₿)</button></div>
+      </div>
+    </div>
+    <p class="muted">Cada partida resta 5 ₿ del saldo. Ganancias y probabilidades son simuladas para la demo.</p>
+  </section>
+</main>
+
+<footer class="foot">Demo educativo — no real money. Proyecto para maquetación y concienciación.</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
